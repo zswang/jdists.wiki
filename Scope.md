@@ -67,43 +67,43 @@ function process(content, encoding, attrs) {}
 function querySelector(selector) {}
 
 /**
-* 执行触发器
-*
-* @param {string} trigger 触发器表达式
-* @return {boolean} 返回触发器是否生效
-*/
+ * 执行触发器
+ *
+ * @param {string} trigger 触发器表达式
+ * @return {boolean} 返回触发器是否生效
+ */
 function execTrigger(trigger) {}
 
 /**
-* 执行数据导入
-*
-* @param {string} importation 导入项表达式 : "#variant" 内存, "@argv" 属性, "filename[?selector]" 文件和代码块
-* @param {Array=} froms 来源结婚，默认全部
-* @return {string} 返回导入的内容
-*/
+ * 执行数据导入
+ *
+ * @param {string} importation 导入项表达式 : "#variant" 内存, "@argv" 属性, "filename[?selector]" 文件和代码块
+ * @param {Array=} froms 来源结婚，默认全部
+ * @return {string} 返回导入的内容
+ */
 function execImport(importation, froms) {}
 
 /**
-* 执行数据导出
-*
-* @param {string} exportation 导出项表达式 : "#variant" 内存, "filename" 文件
-* @return {boolean} 返回导出是否成功
-*/
+ * 执行数据导出
+ *
+ * @param {string} exportation 导出项表达式 : "#variant" 内存, "filename" 文件
+ * @return {boolean} 返回导出是否成功
+ */
 function execExport(exportation, content) {}
 
 /**
-* 编译 CBML 标签节点
-*
-* @param {jdistsNode} node 该节点
-* @param {boolean} isImport 是否为导入方式
-* @return {string} 返回编译后的内容，如果 isImport 为 true 时，不返回前后缀
-*/
+ * 编译 CBML 标签节点
+ *
+ * @param {jdistsNode} node 该节点
+ * @param {boolean} isImport 是否为导入方式
+ * @return {string} 返回编译后的内容，如果 isImport 为 true 时，不返回前后缀
+ */
 function buildBlock(node, isImport) {}
 
 /**
-* 编译当前作用域
-*
-* @return {string} 返回编译后的结果
-*/
+ * 编译当前作用域
+ *
+ * @return {string} 返回编译后的结果
+ */
 function build() {}
 ```
