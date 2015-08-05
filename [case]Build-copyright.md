@@ -1,8 +1,8 @@
 # 示例给源文件添加版权信息
 
-## ../package.json
+### ../package.json
 
-```json
+```js
 {
   "name": "jdists",
   "version": "0.9.7",
@@ -17,7 +17,7 @@
 }
 ```
 
-## input
+### input
 
 ```js
 /*<jdists encoding="ejs" data="../package.json">*/
@@ -44,7 +44,7 @@ var util = require('util');
 ...
 ```
 
-## output
+### output
 
 ```js
 /**
